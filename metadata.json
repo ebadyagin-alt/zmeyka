@@ -1,0 +1,6 @@
+{
+  "name": "Snake Game",
+  "description": "A clean, modern, and elegant classic Snake game featuring multiple difficulty levels, fluid motion animations, retro sound synthesis, and persistent high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
